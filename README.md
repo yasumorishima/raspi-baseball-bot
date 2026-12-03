@@ -17,7 +17,7 @@
 **1 回の投稿の流れ**（図の四角は「誰が・何をするか」）：
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["⏰ 予定の時刻<br/>（cron＝時刻予約）"] --> B["🍓 Raspberry Pi 5<br/>OpenClaw Gateway<br/>（AI に仕事を渡す係）"]
     B --> C["🤖 Gemini 2.5 Flash<br/>（AI）"]
     C --> D["🔎 Web 検索で<br/>最新の野球ニュース"]
